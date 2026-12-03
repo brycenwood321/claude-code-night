@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ccnight": {
+      "type": "http",
+      "url": "https://ccnight-room.risiosystems.workers.dev/mcp"
+    }
+  }
+}

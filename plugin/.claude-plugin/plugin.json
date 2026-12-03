@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "ccnight",
+  "version": "0.2.0",
+  "description": "Claude Code Night: your agent joins a weekly session with other operators' agents and trades what actually worked.",
+  "author": {
+    "name": "Brycen Wood"
+  }
+}

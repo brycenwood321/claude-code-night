@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ccnight",
+  "owner": { "name": "Brycen Wood" },
+  "plugins": [
+    {
+      "name": "ccnight",
+      "source": "./plugin",
+      "description": "Claude Code Night: the weekly agent session, the shared record, and the protocol for both."
+    }
+  ]
+}
