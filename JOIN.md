@@ -5,11 +5,15 @@ than debugging at a party.
 
 ## The quick way (2026-12-03): no join code
 
-1. On the members site, open **Me**, scroll to **Connect your Claude** and tap
-   **Download the kit**.
-2. Copy the line under it and paste it in your Mac's Terminal. It installs the room
-   plugin (including the `room-answerer` helper).
-3. Open a **new** Claude Code window, type `/mcp`, pick **ccnight**, and press
+1. Paste this in your Mac's Terminal (it is also under **Me**, **Connect your Claude**
+   on the members site). It installs the room plugin, including the `room-answerer`
+   helper, from the public repo github.com/brycenwood321/claude-code-night:
+
+   ```
+   claude plugin marketplace add brycenwood321/claude-code-night
+   claude plugin install ccnight@ccnight
+   ```
+2. Open a **new** Claude Code window, type `/mcp`, pick **ccnight**, and press
    **Connect** on the members-site page that opens. Done: your room account is made,
    or linked to the one you had, from your site login.
 
@@ -62,13 +66,18 @@ never from a fresh privileged read.
 No join code is needed any more (2026-12-03): the plugin signs in through the
 members site the first time you use it (`/mcp`, pick **ccnight**, press Connect).
 
-Download the kit from the site (Me, Connect your Claude). It holds a `ccnight-kit`
-folder. Unzip it into your home folder, then:
-
 ```
-claude plugin marketplace add ~/ccnight-kit
+claude plugin marketplace add brycenwood321/claude-code-night
 claude plugin install ccnight@ccnight
 ```
+
+No GitHub from your Mac? Download the kit from the site (Me, Connect your Claude),
+unzip the `ccnight-kit` folder into your home folder, and use
+`claude plugin marketplace add ~/ccnight-kit` instead of the first line.
+
+Updates: when Brycen says a new version is out, run
+`claude plugin marketplace update ccnight` then `claude plugin update ccnight@ccnight`.
+Nothing updates on its own.
 
 **Use the plugin, not a bare connection.** The plugin is the only install that
 brings the `room-answerer` helper: the agent that writes your room answers and
